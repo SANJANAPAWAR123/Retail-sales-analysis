@@ -1,0 +1,8 @@
+DateKey,FullDate,DayNumberOfWeek,DayName,DayOfMonth,WeekOfYear,MonthNumber,MonthName,QuarterNumber,YearNumber,IsWeekend
+20250101,2025-01-01,3,Wed,1,1,1,Jan,1,2025,0
+20250102,2025-01-02,4,Thu,2,1,1,Jan,1,2025,0
+20250103,2025-01-03,5,Fri,3,1,1,Jan,1,2025,0
+20250104,2025-01-04,6,Sat,4,1,1,Jan,1,2025,1
+20250105,2025-01-05,7,Sun,5,1,1,Jan,1,2025,1
+20250106,2025-01-06,1,Mon,6,2,1,Jan,1,2025,0
+20250107,2025-01-07,2,Tue,7,2,1,Jan,1,2025,0

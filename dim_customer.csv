@@ -1,0 +1,5 @@
+CustomerKey,CustomerCode,CustomerName,CustomerType,City,StateName,Country,Segment,IsActive
+1,CUST001,"ABC Retailers",B2B,Pune,Maharashtra,India,Retailer,1
+2,CUST002,"Sunrise Traders",B2B,Mumbai,Maharashtra,India,Distributor,1
+3,CUST003,QuickShop,B2C,Pune,Maharashtra,India,"Small Store",1
+4,CUST004,MegaMart,B2C,Bangalore,Karnataka,India,Supermarket,1

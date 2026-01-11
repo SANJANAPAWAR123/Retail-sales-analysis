@@ -1,0 +1,6 @@
+ProductKey,ProductCode,ProductName,Brand,Category,SubCategory,UOM,IsDiscontinued
+1,PROD001,"Premium Tea 500g",TeaCo,Beverages,Tea,Pack,0
+2,PROD002,"Instant Coffee 200g",BeanCo,Beverages,Coffee,Jar,0
+3,PROD003,"White Sugar 1kg",SweetCo,Grocery,Sugar,Bag,0
+4,PROD004,"Sunflower Oil 1L",OilCo,Grocery,Oil,Bottle,0
+5,PROD005,"Biscuits 100g",SnackCo,Snacks,Biscuits,Pack,0

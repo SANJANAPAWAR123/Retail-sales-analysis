@@ -1,0 +1,4 @@
+StoreKey,StoreCode,StoreName,City,StateName,Region,StoreType
+1,STORE001,"Pune Central Store",Pune,Maharashtra,West,Retail
+2,STORE002,"Mumbai Flagship Store",Mumbai,Maharashtra,West,Retail
+3,STORE003,"Online Warehouse",Pune,Maharashtra,West,Online
